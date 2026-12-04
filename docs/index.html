@@ -260,40 +260,40 @@ canvas.chart{width:100%;height:120px}
 const PORTFOLIO_META = {
   owner:'Harsha', ytdReturn:null, oneDayChange:null,
   allocationTarget:{india:60,us:30,crypto:10},
-  currency: { inr: 92.874 }
+  currency: { inr: 92.97 }
 };
 
 const INDIAN_STOCKS = [
-  {symbol:'KPITTECH',name:'KPIT Technologies',sector:'IT Services',qty:50,buyPrice:1480,currentPrice: 510,buyValue:74000,currentValue: 25500,pnl: -65.5,status: 'critical',alert:'Revenue growth collapsed - margins compressing'},
-  {symbol:'BEL',name:'Bharat Electronics',sector:'Defence',qty:200,buyPrice:148,currentPrice: 424.2,buyValue:29600,currentValue: 84840,pnl: 186.6,status: 'positive',alert:'Defence tailwind - 3x returns, order book strong'},
-  {symbol:'SHRIRAMFIN',name:'Shriram Finance',sector:'NBFC',qty:250,buyPrice:172,currentPrice: 916.35,buyValue:43000,currentValue: 229088,pnl: 432.8,status: 'positive',alert:'Massive compounder - 5.7x returns. Credit cycle sweet spot.'},
-  {symbol:'ETERNAL',name:'Eternal (Zomato)',sector:'Consumer Tech',qty:300,buyPrice:185,currentPrice: 375.95,buyValue:55500,currentValue: 112785,pnl: 103.2,status: 'positive',alert:'Recovery from lows - quick commerce scaling'},
-  {symbol:'HDFCBANK',name:'HDFC Bank',sector:'Banking',qty:60,buyPrice:790,currentPrice: 862,buyValue:47400,currentValue: 51720,pnl: 9.1,status: 'neutral',alert:'Post 1:1 bonus. Merger integration on track.'},
-  {symbol:'RELIANCE',name:'Reliance Industries',sector:'Conglomerate',qty:40,buyPrice:1225,currentPrice: 1335.7,buyValue:49000,currentValue: 53428,pnl: 9.0,status: 'neutral',alert:'Post 1:1 bonus. Jio + Retail growth steady.'},
-  {symbol:'TCS',name:'Tata Consultancy',sector:'IT Services',qty:12,buyPrice:3650,currentPrice: 2500,buyValue:43800,currentValue: 30000,pnl: -31.5,status: 'critical',alert:'IT sector under pressure - macro headwinds persist'},
-  {symbol:'INFY',name:'Infosys',sector:'IT Services',qty:25,buyPrice:1520,currentPrice: 1151.8,buyValue:38000,currentValue: 28795,pnl: -24.2,status: 'critical',alert:'IT sector pressure - margins holding but growth soft'},
-  {symbol:'TMCV',name:'Tata Motors (CV)',sector:'Auto',qty:60,buyPrice:620,currentPrice: 412.95,buyValue:37200,currentValue: 24777,pnl: -33.4,status: 'critical',alert:'Post-demerger into TMCV + TAMO'},
-  {symbol:'BAJFINANCE',name:'Bajaj Finance',sector:'NBFC',qty:60,buyPrice:680,currentPrice: 1091.1,buyValue:40800,currentValue: 65466,pnl: 60.5,status: 'positive',alert:'Post 4:1 bonus + 1:2 split. AUM growth strong.'},
-  {symbol:'SBIN',name:'State Bank of India',sector:'Banking',qty:55,buyPrice:580,currentPrice: 1116,buyValue:31900,currentValue: 61380,pnl: 92.4,status: 'positive',alert:'Banking rally - NIMs stable, asset quality improving'},
-  {symbol:'LT',name:'Larsen & Toubro',sector:'Infrastructure',qty:10,buyPrice:3200,currentPrice: 4130,buyValue:32000,currentValue: 41300,pnl: 29.1,status: 'positive',alert:'Order book at all-time high - infra capex cycle'},
-  {symbol:'SUNPHARMA',name:'Sun Pharma',sector:'Pharma',qty:20,buyPrice:1350,currentPrice: 1900.5,buyValue:27000,currentValue: 38010,pnl: 40.8,status: 'positive',alert:'Specialty portfolio ramping up strongly'},
-  {symbol:'TITAN',name:'Titan Company',sector:'Consumer',qty:8,buyPrice:3400,currentPrice: 4612.4,buyValue:27200,currentValue: 36899,pnl: 35.7,status: 'positive',alert:'Premium jewellery + watches driving growth'},
-  {symbol:'MARUTI',name:'Maruti Suzuki',sector:'Auto',qty:3,buyPrice:10200,currentPrice: 13590,buyValue:30600,currentValue: 40770,pnl: 33.2,status: 'positive',alert:'SUV mix improving margins significantly'},
-  {symbol:'ASIANPAINT',name:'Asian Paints',sector:'Consumer',qty:10,buyPrice:3100,currentPrice: 2586.8,buyValue:31000,currentValue: 25868,pnl: -16.6,status: 'warning',alert:'Competition from Birla Opus + Grasim eating market share'},
-  {symbol:'WIPRO',name:'Wipro',sector:'IT Services',qty:100,buyPrice:210,currentPrice: 190.55,buyValue:21000,currentValue: 19055,pnl: -9.3,status: 'warning',alert:'Post 1:1 bonus. IT sector weakness continues.'},
-  {symbol:'ICICIBANK',name:'ICICI Bank',sector:'Banking',qty:18,buyPrice:960,currentPrice: 1643,buyValue:17280,currentValue: 29574,pnl: 71.1,status: 'positive',alert:'Best-in-class asset quality, consistent performer'},
-  {symbol:'HCLTECH',name:'HCL Technologies',sector:'IT Services',qty:12,buyPrice:1380,currentPrice: 1378.5,buyValue:16560,currentValue: 16542,pnl: -0.1,status: 'neutral',alert:'Services + products mix holding steady'},
-  {symbol:'COALINDIA',name:'Coal India',sector:'Mining',qty:40,buyPrice:380,currentPrice: 390.5,buyValue:15200,currentValue: 15620,pnl: 2.8,status: 'neutral',alert:'Dividend yield 6%+ attractive, steady performer'},
-  {symbol:'ADANIENT',name:'Adani Enterprises',sector:'Conglomerate',qty:5,buyPrice:2800,currentPrice: 2601,buyValue:14000,currentValue: 13005,pnl: -7.1,status: 'warning',alert:'Governance concerns + valuation pressure'},
-  {symbol:'TATAPOWER',name:'Tata Power',sector:'Power',qty:30,buyPrice:380,currentPrice: 327,buyValue:11400,currentValue: 9810,pnl: -13.9,status: 'warning',alert:'Renewable capacity addition on track, flat returns'},
-  {symbol:'IRCTC',name:'IRCTC',sector:'Travel',qty:12,buyPrice:850,currentPrice: 442.7,buyValue:10200,currentValue: 5312,pnl: -47.9,status: 'critical',alert:'Convenience fee cut + competition impact severe'},
-  {symbol:'DMART',name:'Avenue Supermarts',sector:'Retail',qty:2,buyPrice:4200,currentPrice: 3573,buyValue:8400,currentValue: 7146,pnl: -14.9,status: 'warning',alert:'Quick commerce disruption risk persists'},
-  {symbol:'PERSISTENT',name:'Persistent Systems',sector:'IT Services',qty:4,buyPrice:4800,currentPrice: 6148,buyValue:19200,currentValue: 24592,pnl: 28.1,status: 'positive',alert:'Product engineering demand stable but flat returns'},
-  {symbol:'DIXON',name:'Dixon Technologies',sector:'Electronics',qty:3,buyPrice:5500,currentPrice: 13200,buyValue:16500,currentValue: 39600,pnl: 140.0,status: 'positive',alert:'PLI beneficiary - Samsung + Apple partnerships'},
-  {symbol:'HAL',name:'Hindustan Aeronautics',sector:'Defence',qty:5,buyPrice:3200,currentPrice: 5470,buyValue:16000,currentValue: 27350,pnl: 70.9,status: 'positive',alert:'Tejas orders + helicopter exports boosting revenue'},
-  {symbol:'INDHOTEL',name:'Indian Hotels',sector:'Hospitality',qty:15,buyPrice:520,currentPrice: 901.9,buyValue:7800,currentValue: 13529,pnl: 73.4,status: 'positive',alert:'RevPAR expansion, new property openings'},
-  {symbol:'JIOFIN',name:'Jio Financial',sector:'NBFC',qty:20,buyPrice:320,currentPrice: 218.1,buyValue:6400,currentValue: 4362,pnl: -31.8,status: 'critical',alert:'Still in early ramp-up phase, no profitability yet'},
-  {symbol:'PAYTM',name:'One97 Communications',sector:'Fintech',qty:15,buyPrice:680,currentPrice: 1762,buyValue:10200,currentValue: 26430,pnl: 159.1,status: 'positive',alert:'Strong recovery from RBI restrictions! Revenue rebounding.'}
+  {symbol:'KPITTECH',name:'KPIT Technologies',sector:'IT Services',qty:50,buyPrice:1480,currentPrice: 511.4,buyValue:74000,currentValue: 25570,pnl: -65.4,status: 'critical',alert:'Revenue growth collapsed - margins compressing'},
+  {symbol:'BEL',name:'Bharat Electronics',sector:'Defence',qty:200,buyPrice:148,currentPrice: 420.55,buyValue:29600,currentValue: 84110,pnl: 184.2,status: 'positive',alert:'Defence tailwind - 3x returns, order book strong'},
+  {symbol:'SHRIRAMFIN',name:'Shriram Finance',sector:'NBFC',qty:250,buyPrice:172,currentPrice: 903.95,buyValue:43000,currentValue: 225988,pnl: 425.6,status: 'positive',alert:'Massive compounder - 5.7x returns. Credit cycle sweet spot.'},
+  {symbol:'ETERNAL',name:'Eternal (Zomato)',sector:'Consumer Tech',qty:300,buyPrice:185,currentPrice: 371.45,buyValue:55500,currentValue: 111435,pnl: 100.8,status: 'positive',alert:'Recovery from lows - quick commerce scaling'},
+  {symbol:'HDFCBANK',name:'HDFC Bank',sector:'Banking',qty:60,buyPrice:790,currentPrice: 862.1,buyValue:47400,currentValue: 51726,pnl: 9.1,status: 'neutral',alert:'Post 1:1 bonus. Merger integration on track.'},
+  {symbol:'RELIANCE',name:'Reliance Industries',sector:'Conglomerate',qty:40,buyPrice:1225,currentPrice: 1341.6,buyValue:49000,currentValue: 53664,pnl: 9.5,status: 'neutral',alert:'Post 1:1 bonus. Jio + Retail growth steady.'},
+  {symbol:'TCS',name:'Tata Consultancy',sector:'IT Services',qty:12,buyPrice:3650,currentPrice: 2546,buyValue:43800,currentValue: 30552,pnl: -30.2,status: 'critical',alert:'IT sector under pressure - macro headwinds persist'},
+  {symbol:'INFY',name:'Infosys',sector:'IT Services',qty:25,buyPrice:1520,currentPrice: 1171.3,buyValue:38000,currentValue: 29283,pnl: -22.9,status: 'critical',alert:'IT sector pressure - margins holding but growth soft'},
+  {symbol:'TMCV',name:'Tata Motors (CV)',sector:'Auto',qty:60,buyPrice:620,currentPrice: 433.55,buyValue:37200,currentValue: 26013,pnl: -30.1,status: 'critical',alert:'Post-demerger into TMCV + TAMO'},
+  {symbol:'BAJFINANCE',name:'Bajaj Finance',sector:'NBFC',qty:60,buyPrice:680,currentPrice: 1060.5,buyValue:40800,currentValue: 63630,pnl: 56.0,status: 'positive',alert:'Post 4:1 bonus + 1:2 split. AUM growth strong.'},
+  {symbol:'SBIN',name:'State Bank of India',sector:'Banking',qty:55,buyPrice:580,currentPrice: 1126.9,buyValue:31900,currentValue: 61980,pnl: 94.3,status: 'positive',alert:'Banking rally - NIMs stable, asset quality improving'},
+  {symbol:'LT',name:'Larsen & Toubro',sector:'Infrastructure',qty:10,buyPrice:3200,currentPrice: 4110.7,buyValue:32000,currentValue: 41107,pnl: 28.5,status: 'positive',alert:'Order book at all-time high - infra capex cycle'},
+  {symbol:'SUNPHARMA',name:'Sun Pharma',sector:'Pharma',qty:20,buyPrice:1350,currentPrice: 1872.4,buyValue:27000,currentValue: 37448,pnl: 38.7,status: 'positive',alert:'Specialty portfolio ramping up strongly'},
+  {symbol:'TITAN',name:'Titan Company',sector:'Consumer',qty:8,buyPrice:3400,currentPrice: 4575,buyValue:27200,currentValue: 36600,pnl: 34.6,status: 'positive',alert:'Premium jewellery + watches driving growth'},
+  {symbol:'MARUTI',name:'Maruti Suzuki',sector:'Auto',qty:3,buyPrice:10200,currentPrice: 13521,buyValue:30600,currentValue: 40563,pnl: 32.6,status: 'positive',alert:'SUV mix improving margins significantly'},
+  {symbol:'ASIANPAINT',name:'Asian Paints',sector:'Consumer',qty:10,buyPrice:3100,currentPrice: 2576.3,buyValue:31000,currentValue: 25763,pnl: -16.9,status: 'warning',alert:'Competition from Birla Opus + Grasim eating market share'},
+  {symbol:'WIPRO',name:'Wipro',sector:'IT Services',qty:100,buyPrice:210,currentPrice: 195.49,buyValue:21000,currentValue: 19549,pnl: -6.9,status: 'warning',alert:'Post 1:1 bonus. IT sector weakness continues.'},
+  {symbol:'ICICIBANK',name:'ICICI Bank',sector:'Banking',qty:18,buyPrice:960,currentPrice: 1663,buyValue:17280,currentValue: 29934,pnl: 73.2,status: 'positive',alert:'Best-in-class asset quality, consistent performer'},
+  {symbol:'HCLTECH',name:'HCL Technologies',sector:'IT Services',qty:12,buyPrice:1380,currentPrice: 1438.8,buyValue:16560,currentValue: 17266,pnl: 4.3,status: 'neutral',alert:'Services + products mix holding steady'},
+  {symbol:'COALINDIA',name:'Coal India',sector:'Mining',qty:40,buyPrice:380,currentPrice: 387.5,buyValue:15200,currentValue: 15500,pnl: 2.0,status: 'neutral',alert:'Dividend yield 6%+ attractive, steady performer'},
+  {symbol:'ADANIENT',name:'Adani Enterprises',sector:'Conglomerate',qty:5,buyPrice:2800,currentPrice: 2612.9,buyValue:14000,currentValue: 13065,pnl: -6.7,status: 'warning',alert:'Governance concerns + valuation pressure'},
+  {symbol:'TATAPOWER',name:'Tata Power',sector:'Power',qty:30,buyPrice:380,currentPrice: 323,buyValue:11400,currentValue: 9690,pnl: -15.0,status: 'warning',alert:'Renewable capacity addition on track, flat returns'},
+  {symbol:'IRCTC',name:'IRCTC',sector:'Travel',qty:12,buyPrice:850,currentPrice: 445.15,buyValue:10200,currentValue: 5342,pnl: -47.6,status: 'critical',alert:'Convenience fee cut + competition impact severe'},
+  {symbol:'DMART',name:'Avenue Supermarts',sector:'Retail',qty:2,buyPrice:4200,currentPrice: 3579.8,buyValue:8400,currentValue: 7160,pnl: -14.8,status: 'warning',alert:'Quick commerce disruption risk persists'},
+  {symbol:'PERSISTENT',name:'Persistent Systems',sector:'IT Services',qty:4,buyPrice:4800,currentPrice: 6160,buyValue:19200,currentValue: 24640,pnl: 28.3,status: 'positive',alert:'Product engineering demand stable but flat returns'},
+  {symbol:'DIXON',name:'Dixon Technologies',sector:'Electronics',qty:3,buyPrice:5500,currentPrice: 12785,buyValue:16500,currentValue: 38355,pnl: 132.5,status: 'positive',alert:'PLI beneficiary - Samsung + Apple partnerships'},
+  {symbol:'HAL',name:'Hindustan Aeronautics',sector:'Defence',qty:5,buyPrice:3200,currentPrice: 5452,buyValue:16000,currentValue: 27260,pnl: 70.4,status: 'positive',alert:'Tejas orders + helicopter exports boosting revenue'},
+  {symbol:'INDHOTEL',name:'Indian Hotels',sector:'Hospitality',qty:15,buyPrice:520,currentPrice: 905.85,buyValue:7800,currentValue: 13588,pnl: 74.2,status: 'positive',alert:'RevPAR expansion, new property openings'},
+  {symbol:'JIOFIN',name:'Jio Financial',sector:'NBFC',qty:20,buyPrice:320,currentPrice: 216.5,buyValue:6400,currentValue: 4330,pnl: -32.3,status: 'critical',alert:'Still in early ramp-up phase, no profitability yet'},
+  {symbol:'PAYTM',name:'One97 Communications',sector:'Fintech',qty:15,buyPrice:680,currentPrice: 1745,buyValue:10200,currentValue: 26175,pnl: 156.6,status: 'positive',alert:'Strong recovery from RBI restrictions! Revenue rebounding.'}
 ];
 
 const US_STOCKS = [
@@ -316,12 +316,12 @@ const US_STOCKS = [
 ];
 
 const CRYPTO_HOLDINGS = [
-  {symbol:'BTC',name:'Bitcoin',qty:0.012,buyPrice:5200000,currentPrice: 4877215,buyValue:62400,currentValue: 58527,pnl: -6.2,status: 'neutral',alert:'Halving cycle bullish - approaching ATH territory',dominance:54.2,cgId:'bitcoin'},
-  {symbol:'ETH',name:'Ethereum',qty:0.25,buyPrice:320000,currentPrice: 150133,buyValue:80000,currentValue: 37533,pnl: -53.1,status: 'critical',alert:'L2 scaling reducing fee revenue, deflationary thesis weakening',dominance:16.8,cgId:'ethereum'},
-  {symbol:'SOL',name:'Solana',qty:2,buyPrice:18500,currentPrice: 6361.85,buyValue:37000,currentValue: 12724,pnl: -65.6,status: 'critical',alert:'Down 57% - DeFi TVL growing but token underperforming',dominance:2.1,cgId:'solana'},
-  {symbol:'SHIB',name:'Shiba Inu',qty:5000000,currentPrice: 0.00032582,buyPrice:5.0,buyValue:25000,currentValue: 1629,pnl: -93.5,status: 'critical',alert:'Meme coin - down 90%. No fundamental value, EXIT.',dominance:0.4,cgId:'shiba-inu'},
-  {symbol:'AVAX',name:'Avalanche',qty:8,buyPrice:4200,currentPrice: 578.44,buyValue:33600,currentValue: 4628,pnl: -86.2,status: 'critical',alert:'Down 80% - subnet adoption not translating to token value',dominance:0.8,cgId:'avalanche-2'},
-  {symbol:'ADA',name:'Cardano',qty:200,buyPrice:68,currentPrice: 13.06,buyValue:13600,currentValue: 2612,pnl: -80.8,status: 'critical',alert:'Down 65% - ecosystem still small, consider exit',dominance:1.2,cgId:'cardano'}
+  {symbol:'BTC',name:'Bitcoin',qty:0.012,buyPrice:5200000,currentPrice: 4760218,buyValue:62400,currentValue: 57123,pnl: -8.5,status: 'neutral',alert:'Halving cycle bullish - approaching ATH territory',dominance:54.2,cgId:'bitcoin'},
+  {symbol:'ETH',name:'Ethereum',qty:0.25,buyPrice:320000,currentPrice: 145633,buyValue:80000,currentValue: 36408,pnl: -54.5,status: 'critical',alert:'L2 scaling reducing fee revenue, deflationary thesis weakening',dominance:16.8,cgId:'ethereum'},
+  {symbol:'SOL',name:'Solana',qty:2,buyPrice:18500,currentPrice: 6237.94,buyValue:37000,currentValue: 12476,pnl: -66.3,status: 'critical',alert:'Down 57% - DeFi TVL growing but token underperforming',dominance:2.1,cgId:'solana'},
+  {symbol:'SHIB',name:'Shiba Inu',qty:5000000,currentPrice: 0.00031897,buyPrice:5.0,buyValue:25000,currentValue: 1595,pnl: -93.6,status: 'critical',alert:'Meme coin - down 90%. No fundamental value, EXIT.',dominance:0.4,cgId:'shiba-inu'},
+  {symbol:'AVAX',name:'Avalanche',qty:8,buyPrice:4200,currentPrice: 564.59,buyValue:33600,currentValue: 4517,pnl: -86.6,status: 'critical',alert:'Down 80% - subnet adoption not translating to token value',dominance:0.8,cgId:'avalanche-2'},
+  {symbol:'ADA',name:'Cardano',qty:200,buyPrice:68,currentPrice: 12.87,buyValue:13600,currentValue: 2574,pnl: -81.1,status: 'critical',alert:'Down 65% - ecosystem still small, consider exit',dominance:1.2,cgId:'cardano'}
 ];
 
 const QUARTERS = ['Q2 FY23','Q3 FY23','Q4 FY23','Q1 FY24','Q2 FY24','Q3 FY24','Q4 FY24','Q1 FY25','Q2 FY25','Q3 FY25'];
