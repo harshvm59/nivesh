@@ -65,25 +65,25 @@ const US_STOCKS = [
   { symbol: 'AMZN', name: 'Amazon.com', sector: 'E-Commerce / Cloud', qty: 28, buyPrice: 155, currentPrice: 272.83, buyValue: 4340, currentValue: 7639, pnl: 76.0, status: 'positive', alert: 'AWS re-acceleration + retail margin expansion' },
   { symbol: 'AMD', name: 'Advanced Micro Devices', sector: 'Semiconductors', qty: 30, buyPrice: 120, currentPrice: 475.64, buyValue: 3600, currentValue: 14269, pnl: 296.4, status: 'positive', alert: 'Data center GPU share gains, MI300X ramp' },
   { symbol: 'NFLX', name: 'Netflix Inc', sector: 'Streaming', qty: 80, buyPrice: 48, currentPrice: 63.2, buyValue: 3840, currentValue: 5056, pnl: 31.7, status: 'positive', alert: 'Post 10:1 split. Ad tier + password sharing crackdown working.' },
-  { symbol: 'CRM', name: 'Salesforce Inc', sector: 'Enterprise SW', qty: 18, buyPrice: 245, currentPrice: 154.67, buyValue: 4410, currentValue: 2784, pnl: -36.9, status: 'critical', alert: 'Enterprise spending softening, AI agents competition' },
+  { symbol: 'CRM', name: 'Salesforce Inc', sector: 'Enterprise SW', qty: 18, buyPrice: 245, currentPrice: 154.69, buyValue: 4410, currentValue: 2784, pnl: -36.9, status: 'critical', alert: 'Enterprise spending softening, AI agents competition' },
   { symbol: 'AVGO', name: 'Broadcom Inc', sector: 'Semiconductors', qty: 25, buyPrice: 155, currentPrice: 388.94, buyValue: 3875, currentValue: 9724, pnl: 150.9, status: 'positive', alert: 'VMware integration complete + AI networking demand' },
   { symbol: 'PLTR', name: 'Palantir Technologies', sector: 'AI / Analytics', qty: 100, buyPrice: 22, currentPrice: 205.75, buyValue: 2200, currentValue: 20575, pnl: 835.2, status: 'positive', alert: 'AIP platform driving commercial growth. [Holdings need verification]' },
-  { symbol: 'SNOW', name: 'Snowflake Inc', sector: 'Cloud Data', qty: 20, buyPrice: 185, currentPrice: 294.69, buyValue: 3700, currentValue: 5894, pnl: 59.3, status: 'positive', alert: 'Consumption model headwinds but stabilizing' },
+  { symbol: 'SNOW', name: 'Snowflake Inc', sector: 'Cloud Data', qty: 20, buyPrice: 185, currentPrice: 294.59, buyValue: 3700, currentValue: 5892, pnl: 59.2, status: 'positive', alert: 'Consumption model headwinds but stabilizing' },
   { symbol: 'COIN', name: 'Coinbase Global', sector: 'Crypto Exchange', qty: 15, buyPrice: 180, currentPrice: 97.08, buyValue: 2700, currentValue: 1456, pnl: -46.1, status: 'critical', alert: 'Tied to crypto cycle - Bitcoin holding well' },
   { symbol: 'SOFI', name: 'SoFi Technologies', sector: 'Fintech', qty: 200, buyPrice: 8.5, currentPrice: 12.98, buyValue: 1700, currentValue: 2596, pnl: 52.7, status: 'positive', alert: 'Bank charter driving NII growth, membership expanding' },
-  { symbol: 'NIO', name: 'NIO Inc', sector: 'EV', qty: 300, buyPrice: 8, currentPrice: 2.74, buyValue: 2400, currentValue: 822, pnl: -65.8, status: 'critical', alert: 'Cash burn + China EV price war. No path to profitability.' },
+  { symbol: 'NIO', name: 'NIO Inc', sector: 'EV', qty: 300, buyPrice: 8, currentPrice: 2.75, buyValue: 2400, currentValue: 825, pnl: -65.6, status: 'critical', alert: 'Cash burn + China EV price war. No path to profitability.' },
 ];
 
 // ═══════════════════════════════════════════════════════════
 // CRYPTO - 6 Holdings (prices in INR from CoinGecko)
 // ═══════════════════════════════════════════════════════════
 const CRYPTO_HOLDINGS = [
-  { symbol: 'BTC', name: 'Bitcoin', qty: 0.012, buyPrice: 5200000, currentPrice: 4393800, buyValue: 62400, currentValue: 52726, pnl: -15.5, status: 'warning', alert: 'Halving cycle bullish - approaching ATH territory', dominance: 54.2 },
-  { symbol: 'ETH', name: 'Ethereum', qty: 0.25, buyPrice: 320000, currentPrice: 141888, buyValue: 80000, currentValue: 35472, pnl: -55.7, status: 'critical', alert: 'L2 scaling reducing fee revenue, deflationary thesis weakening', dominance: 16.8 },
-  { symbol: 'SOL', name: 'Solana', qty: 2, buyPrice: 18500, currentPrice: 5575.42, buyValue: 37000, currentValue: 11151, pnl: -69.9, status: 'critical', alert: 'Down 57% - DeFi TVL growing but token underperforming', dominance: 2.1 },
-  { symbol: 'SHIB', name: 'Shiba Inu', qty: 5000000, currentPrice: 0.0002988, buyPrice: 5.0, buyValue: 25000, currentValue: 1494, pnl: -94.0, status: 'critical', alert: 'Meme coin - down 90%. No fundamental value, EXIT.', dominance: 0.4 },
-  { symbol: 'AVAX', name: 'Avalanche', qty: 8, buyPrice: 4200, currentPrice: 534.74, buyValue: 33600, currentValue: 4278, pnl: -87.3, status: 'critical', alert: 'Down 80% - subnet adoption not translating to token value', dominance: 0.8 },
-  { symbol: 'ADA', name: 'Cardano', qty: 200, buyPrice: 68, currentPrice: 11.89, buyValue: 13600, currentValue: 2378, pnl: -82.5, status: 'critical', alert: 'Down 65% - ecosystem still small, consider exit', dominance: 1.2 },
+  { symbol: 'BTC', name: 'Bitcoin', qty: 0.012, buyPrice: 5200000, currentPrice: 4371030, buyValue: 62400, currentValue: 52452, pnl: -15.9, status: 'warning', alert: 'Halving cycle bullish - approaching ATH territory', dominance: 54.2 },
+  { symbol: 'ETH', name: 'Ethereum', qty: 0.25, buyPrice: 320000, currentPrice: 140879, buyValue: 80000, currentValue: 35220, pnl: -56.0, status: 'critical', alert: 'L2 scaling reducing fee revenue, deflationary thesis weakening', dominance: 16.8 },
+  { symbol: 'SOL', name: 'Solana', qty: 2, buyPrice: 18500, currentPrice: 5455.51, buyValue: 37000, currentValue: 10911, pnl: -70.5, status: 'critical', alert: 'Down 57% - DeFi TVL growing but token underperforming', dominance: 2.1 },
+  { symbol: 'SHIB', name: 'Shiba Inu', qty: 5000000, currentPrice: 0.00029539, buyPrice: 5.0, buyValue: 25000, currentValue: 1477, pnl: -94.1, status: 'critical', alert: 'Meme coin - down 90%. No fundamental value, EXIT.', dominance: 0.4 },
+  { symbol: 'AVAX', name: 'Avalanche', qty: 8, buyPrice: 4200, currentPrice: 529.8, buyValue: 33600, currentValue: 4238, pnl: -87.4, status: 'critical', alert: 'Down 80% - subnet adoption not translating to token value', dominance: 0.8 },
+  { symbol: 'ADA', name: 'Cardano', qty: 200, buyPrice: 68, currentPrice: 11.71, buyValue: 13600, currentValue: 2342, pnl: -82.8, status: 'critical', alert: 'Down 65% - ecosystem still small, consider exit', dominance: 1.2 },
 ];
 
 // ═══════════════════════════════════════════════════════════
